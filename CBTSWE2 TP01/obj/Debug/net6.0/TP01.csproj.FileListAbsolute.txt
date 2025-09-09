@@ -1,0 +1,204 @@
+C:\Users\Fernando\OneDrive\Área de Trabalho\SWII6-TP01-main\SWII6 TP01\bin\Debug\net6.0\TP01.exe
+C:\Users\Fernando\OneDrive\Área de Trabalho\SWII6-TP01-main\SWII6 TP01\bin\Debug\net6.0\TP01.deps.json
+C:\Users\Fernando\OneDrive\Área de Trabalho\SWII6-TP01-main\SWII6 TP01\bin\Debug\net6.0\TP01.runtimeconfig.json
+C:\Users\Fernando\OneDrive\Área de Trabalho\SWII6-TP01-main\SWII6 TP01\bin\Debug\net6.0\TP01.dll
+C:\Users\Fernando\OneDrive\Área de Trabalho\SWII6-TP01-main\SWII6 TP01\bin\Debug\net6.0\TP01.pdb
+C:\Users\Fernando\OneDrive\Área de Trabalho\SWII6-TP01-main\SWII6 TP01\bin\Debug\net6.0\Microsoft.AspNetCore.Connections.Abstractions.dll
+C:\Users\Fernando\OneDrive\Área de Trabalho\SWII6-TP01-main\SWII6 TP01\bin\Debug\net6.0\Microsoft.AspNetCore.Hosting.dll
+C:\Users\Fernando\OneDrive\Área de Trabalho\SWII6-TP01-main\SWII6 TP01\bin\Debug\net6.0\Microsoft.AspNetCore.Hosting.Abstractions.dll
+C:\Users\Fernando\OneDrive\Área de Trabalho\SWII6-TP01-main\SWII6 TP01\bin\Debug\net6.0\Microsoft.AspNetCore.Hosting.Server.Abstractions.dll
+C:\Users\Fernando\OneDrive\Área de Trabalho\SWII6-TP01-main\SWII6 TP01\bin\Debug\net6.0\Microsoft.AspNetCore.Http.dll
+C:\Users\Fernando\OneDrive\Área de Trabalho\SWII6-TP01-main\SWII6 TP01\bin\Debug\net6.0\Microsoft.AspNetCore.Http.Abstractions.dll
+C:\Users\Fernando\OneDrive\Área de Trabalho\SWII6-TP01-main\SWII6 TP01\bin\Debug\net6.0\Microsoft.AspNetCore.Http.Extensions.dll
+C:\Users\Fernando\OneDrive\Área de Trabalho\SWII6-TP01-main\SWII6 TP01\bin\Debug\net6.0\Microsoft.AspNetCore.Http.Features.dll
+C:\Users\Fernando\OneDrive\Área de Trabalho\SWII6-TP01-main\SWII6 TP01\bin\Debug\net6.0\Microsoft.AspNetCore.Routing.dll
+C:\Users\Fernando\OneDrive\Área de Trabalho\SWII6-TP01-main\SWII6 TP01\bin\Debug\net6.0\Microsoft.AspNetCore.Routing.Abstractions.dll
+C:\Users\Fernando\OneDrive\Área de Trabalho\SWII6-TP01-main\SWII6 TP01\bin\Debug\net6.0\Microsoft.AspNetCore.Server.Kestrel.dll
+C:\Users\Fernando\OneDrive\Área de Trabalho\SWII6-TP01-main\SWII6 TP01\bin\Debug\net6.0\Microsoft.AspNetCore.Server.Kestrel.Core.dll
+C:\Users\Fernando\OneDrive\Área de Trabalho\SWII6-TP01-main\SWII6 TP01\bin\Debug\net6.0\Microsoft.AspNetCore.Server.Kestrel.Https.dll
+C:\Users\Fernando\OneDrive\Área de Trabalho\SWII6-TP01-main\SWII6 TP01\bin\Debug\net6.0\Microsoft.AspNetCore.Server.Kestrel.Transport.Abstractions.dll
+C:\Users\Fernando\OneDrive\Área de Trabalho\SWII6-TP01-main\SWII6 TP01\bin\Debug\net6.0\Microsoft.AspNetCore.Server.Kestrel.Transport.Sockets.dll
+C:\Users\Fernando\OneDrive\Área de Trabalho\SWII6-TP01-main\SWII6 TP01\bin\Debug\net6.0\Microsoft.AspNetCore.WebUtilities.dll
+C:\Users\Fernando\OneDrive\Área de Trabalho\SWII6-TP01-main\SWII6 TP01\bin\Debug\net6.0\Microsoft.Extensions.Configuration.dll
+C:\Users\Fernando\OneDrive\Área de Trabalho\SWII6-TP01-main\SWII6 TP01\bin\Debug\net6.0\Microsoft.Extensions.Configuration.Abstractions.dll
+C:\Users\Fernando\OneDrive\Área de Trabalho\SWII6-TP01-main\SWII6 TP01\bin\Debug\net6.0\Microsoft.Extensions.Configuration.Binder.dll
+C:\Users\Fernando\OneDrive\Área de Trabalho\SWII6-TP01-main\SWII6 TP01\bin\Debug\net6.0\Microsoft.Extensions.Configuration.EnvironmentVariables.dll
+C:\Users\Fernando\OneDrive\Área de Trabalho\SWII6-TP01-main\SWII6 TP01\bin\Debug\net6.0\Microsoft.Extensions.Configuration.FileExtensions.dll
+C:\Users\Fernando\OneDrive\Área de Trabalho\SWII6-TP01-main\SWII6 TP01\bin\Debug\net6.0\Microsoft.Extensions.DependencyInjection.dll
+C:\Users\Fernando\OneDrive\Área de Trabalho\SWII6-TP01-main\SWII6 TP01\bin\Debug\net6.0\Microsoft.Extensions.DependencyInjection.Abstractions.dll
+C:\Users\Fernando\OneDrive\Área de Trabalho\SWII6-TP01-main\SWII6 TP01\bin\Debug\net6.0\Microsoft.Extensions.FileProviders.Abstractions.dll
+C:\Users\Fernando\OneDrive\Área de Trabalho\SWII6-TP01-main\SWII6 TP01\bin\Debug\net6.0\Microsoft.Extensions.FileProviders.Physical.dll
+C:\Users\Fernando\OneDrive\Área de Trabalho\SWII6-TP01-main\SWII6 TP01\bin\Debug\net6.0\Microsoft.Extensions.FileSystemGlobbing.dll
+C:\Users\Fernando\OneDrive\Área de Trabalho\SWII6-TP01-main\SWII6 TP01\bin\Debug\net6.0\Microsoft.Extensions.Hosting.Abstractions.dll
+C:\Users\Fernando\OneDrive\Área de Trabalho\SWII6-TP01-main\SWII6 TP01\bin\Debug\net6.0\Microsoft.Extensions.Logging.dll
+C:\Users\Fernando\OneDrive\Área de Trabalho\SWII6-TP01-main\SWII6 TP01\bin\Debug\net6.0\Microsoft.Extensions.Logging.Abstractions.dll
+C:\Users\Fernando\OneDrive\Área de Trabalho\SWII6-TP01-main\SWII6 TP01\bin\Debug\net6.0\Microsoft.Extensions.ObjectPool.dll
+C:\Users\Fernando\OneDrive\Área de Trabalho\SWII6-TP01-main\SWII6 TP01\bin\Debug\net6.0\Microsoft.Extensions.Options.dll
+C:\Users\Fernando\OneDrive\Área de Trabalho\SWII6-TP01-main\SWII6 TP01\bin\Debug\net6.0\Microsoft.Extensions.Primitives.dll
+C:\Users\Fernando\OneDrive\Área de Trabalho\SWII6-TP01-main\SWII6 TP01\bin\Debug\net6.0\Microsoft.Net.Http.Headers.dll
+C:\Users\Fernando\OneDrive\Área de Trabalho\SWII6-TP01-main\SWII6 TP01\bin\Debug\net6.0\Newtonsoft.Json.dll
+C:\Users\Fernando\OneDrive\Área de Trabalho\SWII6-TP01-main\SWII6 TP01\bin\Debug\net6.0\System.IO.Pipelines.dll
+C:\Users\Fernando\OneDrive\Área de Trabalho\SWII6-TP01-main\SWII6 TP01\obj\Debug\net6.0\TP01.csproj.AssemblyReference.cache
+C:\Users\Fernando\OneDrive\Área de Trabalho\SWII6-TP01-main\SWII6 TP01\obj\Debug\net6.0\TP01.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Fernando\OneDrive\Área de Trabalho\SWII6-TP01-main\SWII6 TP01\obj\Debug\net6.0\TP01.AssemblyInfoInputs.cache
+C:\Users\Fernando\OneDrive\Área de Trabalho\SWII6-TP01-main\SWII6 TP01\obj\Debug\net6.0\TP01.AssemblyInfo.cs
+C:\Users\Fernando\OneDrive\Área de Trabalho\SWII6-TP01-main\SWII6 TP01\obj\Debug\net6.0\TP01.csproj.CoreCompileInputs.cache
+C:\Users\Fernando\OneDrive\Área de Trabalho\SWII6-TP01-main\SWII6 TP01\obj\Debug\net6.0\TP01.csproj.Up2Date
+C:\Users\Fernando\OneDrive\Área de Trabalho\SWII6-TP01-main\SWII6 TP01\obj\Debug\net6.0\TP01.dll
+C:\Users\Fernando\OneDrive\Área de Trabalho\SWII6-TP01-main\SWII6 TP01\obj\Debug\net6.0\refint\TP01.dll
+C:\Users\Fernando\OneDrive\Área de Trabalho\SWII6-TP01-main\SWII6 TP01\obj\Debug\net6.0\TP01.pdb
+C:\Users\Fernando\OneDrive\Área de Trabalho\SWII6-TP01-main\SWII6 TP01\obj\Debug\net6.0\TP01.genruntimeconfig.cache
+C:\Users\Fernando\OneDrive\Área de Trabalho\SWII6-TP01-main\SWII6 TP01\obj\Debug\net6.0\ref\TP01.dll
+C:\Users\Fernando\OneDrive\Área de Trabalho\SWII6-TP01-main\CBTSWE2 TP01\bin\Debug\net6.0\TP01.exe
+C:\Users\Fernando\OneDrive\Área de Trabalho\SWII6-TP01-main\CBTSWE2 TP01\bin\Debug\net6.0\TP01.deps.json
+C:\Users\Fernando\OneDrive\Área de Trabalho\SWII6-TP01-main\CBTSWE2 TP01\bin\Debug\net6.0\TP01.runtimeconfig.json
+C:\Users\Fernando\OneDrive\Área de Trabalho\SWII6-TP01-main\CBTSWE2 TP01\bin\Debug\net6.0\TP01.dll
+C:\Users\Fernando\OneDrive\Área de Trabalho\SWII6-TP01-main\CBTSWE2 TP01\bin\Debug\net6.0\TP01.pdb
+C:\Users\Fernando\OneDrive\Área de Trabalho\SWII6-TP01-main\CBTSWE2 TP01\bin\Debug\net6.0\Microsoft.AspNetCore.Connections.Abstractions.dll
+C:\Users\Fernando\OneDrive\Área de Trabalho\SWII6-TP01-main\CBTSWE2 TP01\bin\Debug\net6.0\Microsoft.AspNetCore.Hosting.dll
+C:\Users\Fernando\OneDrive\Área de Trabalho\SWII6-TP01-main\CBTSWE2 TP01\bin\Debug\net6.0\Microsoft.AspNetCore.Hosting.Abstractions.dll
+C:\Users\Fernando\OneDrive\Área de Trabalho\SWII6-TP01-main\CBTSWE2 TP01\bin\Debug\net6.0\Microsoft.AspNetCore.Hosting.Server.Abstractions.dll
+C:\Users\Fernando\OneDrive\Área de Trabalho\SWII6-TP01-main\CBTSWE2 TP01\bin\Debug\net6.0\Microsoft.AspNetCore.Http.dll
+C:\Users\Fernando\OneDrive\Área de Trabalho\SWII6-TP01-main\CBTSWE2 TP01\bin\Debug\net6.0\Microsoft.AspNetCore.Http.Abstractions.dll
+C:\Users\Fernando\OneDrive\Área de Trabalho\SWII6-TP01-main\CBTSWE2 TP01\bin\Debug\net6.0\Microsoft.AspNetCore.Http.Extensions.dll
+C:\Users\Fernando\OneDrive\Área de Trabalho\SWII6-TP01-main\CBTSWE2 TP01\bin\Debug\net6.0\Microsoft.AspNetCore.Http.Features.dll
+C:\Users\Fernando\OneDrive\Área de Trabalho\SWII6-TP01-main\CBTSWE2 TP01\bin\Debug\net6.0\Microsoft.AspNetCore.Routing.dll
+C:\Users\Fernando\OneDrive\Área de Trabalho\SWII6-TP01-main\CBTSWE2 TP01\bin\Debug\net6.0\Microsoft.AspNetCore.Routing.Abstractions.dll
+C:\Users\Fernando\OneDrive\Área de Trabalho\SWII6-TP01-main\CBTSWE2 TP01\bin\Debug\net6.0\Microsoft.AspNetCore.Server.Kestrel.dll
+C:\Users\Fernando\OneDrive\Área de Trabalho\SWII6-TP01-main\CBTSWE2 TP01\bin\Debug\net6.0\Microsoft.AspNetCore.Server.Kestrel.Core.dll
+C:\Users\Fernando\OneDrive\Área de Trabalho\SWII6-TP01-main\CBTSWE2 TP01\bin\Debug\net6.0\Microsoft.AspNetCore.Server.Kestrel.Https.dll
+C:\Users\Fernando\OneDrive\Área de Trabalho\SWII6-TP01-main\CBTSWE2 TP01\bin\Debug\net6.0\Microsoft.AspNetCore.Server.Kestrel.Transport.Abstractions.dll
+C:\Users\Fernando\OneDrive\Área de Trabalho\SWII6-TP01-main\CBTSWE2 TP01\bin\Debug\net6.0\Microsoft.AspNetCore.Server.Kestrel.Transport.Sockets.dll
+C:\Users\Fernando\OneDrive\Área de Trabalho\SWII6-TP01-main\CBTSWE2 TP01\bin\Debug\net6.0\Microsoft.AspNetCore.WebUtilities.dll
+C:\Users\Fernando\OneDrive\Área de Trabalho\SWII6-TP01-main\CBTSWE2 TP01\bin\Debug\net6.0\Microsoft.Extensions.Configuration.dll
+C:\Users\Fernando\OneDrive\Área de Trabalho\SWII6-TP01-main\CBTSWE2 TP01\bin\Debug\net6.0\Microsoft.Extensions.Configuration.Abstractions.dll
+C:\Users\Fernando\OneDrive\Área de Trabalho\SWII6-TP01-main\CBTSWE2 TP01\bin\Debug\net6.0\Microsoft.Extensions.Configuration.Binder.dll
+C:\Users\Fernando\OneDrive\Área de Trabalho\SWII6-TP01-main\CBTSWE2 TP01\bin\Debug\net6.0\Microsoft.Extensions.Configuration.EnvironmentVariables.dll
+C:\Users\Fernando\OneDrive\Área de Trabalho\SWII6-TP01-main\CBTSWE2 TP01\bin\Debug\net6.0\Microsoft.Extensions.Configuration.FileExtensions.dll
+C:\Users\Fernando\OneDrive\Área de Trabalho\SWII6-TP01-main\CBTSWE2 TP01\bin\Debug\net6.0\Microsoft.Extensions.DependencyInjection.dll
+C:\Users\Fernando\OneDrive\Área de Trabalho\SWII6-TP01-main\CBTSWE2 TP01\bin\Debug\net6.0\Microsoft.Extensions.DependencyInjection.Abstractions.dll
+C:\Users\Fernando\OneDrive\Área de Trabalho\SWII6-TP01-main\CBTSWE2 TP01\bin\Debug\net6.0\Microsoft.Extensions.FileProviders.Abstractions.dll
+C:\Users\Fernando\OneDrive\Área de Trabalho\SWII6-TP01-main\CBTSWE2 TP01\bin\Debug\net6.0\Microsoft.Extensions.FileProviders.Physical.dll
+C:\Users\Fernando\OneDrive\Área de Trabalho\SWII6-TP01-main\CBTSWE2 TP01\bin\Debug\net6.0\Microsoft.Extensions.FileSystemGlobbing.dll
+C:\Users\Fernando\OneDrive\Área de Trabalho\SWII6-TP01-main\CBTSWE2 TP01\bin\Debug\net6.0\Microsoft.Extensions.Hosting.Abstractions.dll
+C:\Users\Fernando\OneDrive\Área de Trabalho\SWII6-TP01-main\CBTSWE2 TP01\bin\Debug\net6.0\Microsoft.Extensions.Logging.dll
+C:\Users\Fernando\OneDrive\Área de Trabalho\SWII6-TP01-main\CBTSWE2 TP01\bin\Debug\net6.0\Microsoft.Extensions.Logging.Abstractions.dll
+C:\Users\Fernando\OneDrive\Área de Trabalho\SWII6-TP01-main\CBTSWE2 TP01\bin\Debug\net6.0\Microsoft.Extensions.ObjectPool.dll
+C:\Users\Fernando\OneDrive\Área de Trabalho\SWII6-TP01-main\CBTSWE2 TP01\bin\Debug\net6.0\Microsoft.Extensions.Options.dll
+C:\Users\Fernando\OneDrive\Área de Trabalho\SWII6-TP01-main\CBTSWE2 TP01\bin\Debug\net6.0\Microsoft.Extensions.Primitives.dll
+C:\Users\Fernando\OneDrive\Área de Trabalho\SWII6-TP01-main\CBTSWE2 TP01\bin\Debug\net6.0\Microsoft.Net.Http.Headers.dll
+C:\Users\Fernando\OneDrive\Área de Trabalho\SWII6-TP01-main\CBTSWE2 TP01\bin\Debug\net6.0\Newtonsoft.Json.dll
+C:\Users\Fernando\OneDrive\Área de Trabalho\SWII6-TP01-main\CBTSWE2 TP01\bin\Debug\net6.0\System.IO.Pipelines.dll
+C:\Users\Fernando\OneDrive\Área de Trabalho\SWII6-TP01-main\CBTSWE2 TP01\obj\Debug\net6.0\TP01.csproj.AssemblyReference.cache
+C:\Users\Fernando\OneDrive\Área de Trabalho\SWII6-TP01-main\CBTSWE2 TP01\obj\Debug\net6.0\TP01.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Fernando\OneDrive\Área de Trabalho\SWII6-TP01-main\CBTSWE2 TP01\obj\Debug\net6.0\TP01.AssemblyInfoInputs.cache
+C:\Users\Fernando\OneDrive\Área de Trabalho\SWII6-TP01-main\CBTSWE2 TP01\obj\Debug\net6.0\TP01.AssemblyInfo.cs
+C:\Users\Fernando\OneDrive\Área de Trabalho\SWII6-TP01-main\CBTSWE2 TP01\obj\Debug\net6.0\TP01.csproj.CoreCompileInputs.cache
+C:\Users\Fernando\OneDrive\Área de Trabalho\SWII6-TP01-main\CBTSWE2 TP01\obj\Debug\net6.0\TP01.csproj.Up2Date
+C:\Users\Fernando\OneDrive\Área de Trabalho\SWII6-TP01-main\CBTSWE2 TP01\obj\Debug\net6.0\TP01.dll
+C:\Users\Fernando\OneDrive\Área de Trabalho\SWII6-TP01-main\CBTSWE2 TP01\obj\Debug\net6.0\refint\TP01.dll
+C:\Users\Fernando\OneDrive\Área de Trabalho\SWII6-TP01-main\CBTSWE2 TP01\obj\Debug\net6.0\TP01.pdb
+C:\Users\Fernando\OneDrive\Área de Trabalho\SWII6-TP01-main\CBTSWE2 TP01\obj\Debug\net6.0\TP01.genruntimeconfig.cache
+C:\Users\Fernando\OneDrive\Área de Trabalho\SWII6-TP01-main\CBTSWE2 TP01\obj\Debug\net6.0\ref\TP01.dll
+C:\Users\Fernando\OneDrive\Área de Trabalho\CBTSWE2-TP01-main\CBTSWE2 TP01\bin\Debug\net6.0\TP01.exe
+C:\Users\Fernando\OneDrive\Área de Trabalho\CBTSWE2-TP01-main\CBTSWE2 TP01\bin\Debug\net6.0\TP01.deps.json
+C:\Users\Fernando\OneDrive\Área de Trabalho\CBTSWE2-TP01-main\CBTSWE2 TP01\bin\Debug\net6.0\TP01.runtimeconfig.json
+C:\Users\Fernando\OneDrive\Área de Trabalho\CBTSWE2-TP01-main\CBTSWE2 TP01\bin\Debug\net6.0\TP01.dll
+C:\Users\Fernando\OneDrive\Área de Trabalho\CBTSWE2-TP01-main\CBTSWE2 TP01\bin\Debug\net6.0\TP01.pdb
+C:\Users\Fernando\OneDrive\Área de Trabalho\CBTSWE2-TP01-main\CBTSWE2 TP01\bin\Debug\net6.0\Microsoft.AspNetCore.Connections.Abstractions.dll
+C:\Users\Fernando\OneDrive\Área de Trabalho\CBTSWE2-TP01-main\CBTSWE2 TP01\bin\Debug\net6.0\Microsoft.AspNetCore.Hosting.dll
+C:\Users\Fernando\OneDrive\Área de Trabalho\CBTSWE2-TP01-main\CBTSWE2 TP01\bin\Debug\net6.0\Microsoft.AspNetCore.Hosting.Abstractions.dll
+C:\Users\Fernando\OneDrive\Área de Trabalho\CBTSWE2-TP01-main\CBTSWE2 TP01\bin\Debug\net6.0\Microsoft.AspNetCore.Hosting.Server.Abstractions.dll
+C:\Users\Fernando\OneDrive\Área de Trabalho\CBTSWE2-TP01-main\CBTSWE2 TP01\bin\Debug\net6.0\Microsoft.AspNetCore.Http.dll
+C:\Users\Fernando\OneDrive\Área de Trabalho\CBTSWE2-TP01-main\CBTSWE2 TP01\bin\Debug\net6.0\Microsoft.AspNetCore.Http.Abstractions.dll
+C:\Users\Fernando\OneDrive\Área de Trabalho\CBTSWE2-TP01-main\CBTSWE2 TP01\bin\Debug\net6.0\Microsoft.AspNetCore.Http.Extensions.dll
+C:\Users\Fernando\OneDrive\Área de Trabalho\CBTSWE2-TP01-main\CBTSWE2 TP01\bin\Debug\net6.0\Microsoft.AspNetCore.Http.Features.dll
+C:\Users\Fernando\OneDrive\Área de Trabalho\CBTSWE2-TP01-main\CBTSWE2 TP01\bin\Debug\net6.0\Microsoft.AspNetCore.Routing.dll
+C:\Users\Fernando\OneDrive\Área de Trabalho\CBTSWE2-TP01-main\CBTSWE2 TP01\bin\Debug\net6.0\Microsoft.AspNetCore.Routing.Abstractions.dll
+C:\Users\Fernando\OneDrive\Área de Trabalho\CBTSWE2-TP01-main\CBTSWE2 TP01\bin\Debug\net6.0\Microsoft.AspNetCore.Server.Kestrel.dll
+C:\Users\Fernando\OneDrive\Área de Trabalho\CBTSWE2-TP01-main\CBTSWE2 TP01\bin\Debug\net6.0\Microsoft.AspNetCore.Server.Kestrel.Core.dll
+C:\Users\Fernando\OneDrive\Área de Trabalho\CBTSWE2-TP01-main\CBTSWE2 TP01\bin\Debug\net6.0\Microsoft.AspNetCore.Server.Kestrel.Https.dll
+C:\Users\Fernando\OneDrive\Área de Trabalho\CBTSWE2-TP01-main\CBTSWE2 TP01\bin\Debug\net6.0\Microsoft.AspNetCore.Server.Kestrel.Transport.Abstractions.dll
+C:\Users\Fernando\OneDrive\Área de Trabalho\CBTSWE2-TP01-main\CBTSWE2 TP01\bin\Debug\net6.0\Microsoft.AspNetCore.Server.Kestrel.Transport.Sockets.dll
+C:\Users\Fernando\OneDrive\Área de Trabalho\CBTSWE2-TP01-main\CBTSWE2 TP01\bin\Debug\net6.0\Microsoft.AspNetCore.WebUtilities.dll
+C:\Users\Fernando\OneDrive\Área de Trabalho\CBTSWE2-TP01-main\CBTSWE2 TP01\bin\Debug\net6.0\Microsoft.Extensions.Configuration.dll
+C:\Users\Fernando\OneDrive\Área de Trabalho\CBTSWE2-TP01-main\CBTSWE2 TP01\bin\Debug\net6.0\Microsoft.Extensions.Configuration.Abstractions.dll
+C:\Users\Fernando\OneDrive\Área de Trabalho\CBTSWE2-TP01-main\CBTSWE2 TP01\bin\Debug\net6.0\Microsoft.Extensions.Configuration.Binder.dll
+C:\Users\Fernando\OneDrive\Área de Trabalho\CBTSWE2-TP01-main\CBTSWE2 TP01\bin\Debug\net6.0\Microsoft.Extensions.Configuration.EnvironmentVariables.dll
+C:\Users\Fernando\OneDrive\Área de Trabalho\CBTSWE2-TP01-main\CBTSWE2 TP01\bin\Debug\net6.0\Microsoft.Extensions.Configuration.FileExtensions.dll
+C:\Users\Fernando\OneDrive\Área de Trabalho\CBTSWE2-TP01-main\CBTSWE2 TP01\bin\Debug\net6.0\Microsoft.Extensions.DependencyInjection.dll
+C:\Users\Fernando\OneDrive\Área de Trabalho\CBTSWE2-TP01-main\CBTSWE2 TP01\bin\Debug\net6.0\Microsoft.Extensions.DependencyInjection.Abstractions.dll
+C:\Users\Fernando\OneDrive\Área de Trabalho\CBTSWE2-TP01-main\CBTSWE2 TP01\bin\Debug\net6.0\Microsoft.Extensions.FileProviders.Abstractions.dll
+C:\Users\Fernando\OneDrive\Área de Trabalho\CBTSWE2-TP01-main\CBTSWE2 TP01\bin\Debug\net6.0\Microsoft.Extensions.FileProviders.Physical.dll
+C:\Users\Fernando\OneDrive\Área de Trabalho\CBTSWE2-TP01-main\CBTSWE2 TP01\bin\Debug\net6.0\Microsoft.Extensions.FileSystemGlobbing.dll
+C:\Users\Fernando\OneDrive\Área de Trabalho\CBTSWE2-TP01-main\CBTSWE2 TP01\bin\Debug\net6.0\Microsoft.Extensions.Hosting.Abstractions.dll
+C:\Users\Fernando\OneDrive\Área de Trabalho\CBTSWE2-TP01-main\CBTSWE2 TP01\bin\Debug\net6.0\Microsoft.Extensions.Logging.dll
+C:\Users\Fernando\OneDrive\Área de Trabalho\CBTSWE2-TP01-main\CBTSWE2 TP01\bin\Debug\net6.0\Microsoft.Extensions.Logging.Abstractions.dll
+C:\Users\Fernando\OneDrive\Área de Trabalho\CBTSWE2-TP01-main\CBTSWE2 TP01\bin\Debug\net6.0\Microsoft.Extensions.ObjectPool.dll
+C:\Users\Fernando\OneDrive\Área de Trabalho\CBTSWE2-TP01-main\CBTSWE2 TP01\bin\Debug\net6.0\Microsoft.Extensions.Options.dll
+C:\Users\Fernando\OneDrive\Área de Trabalho\CBTSWE2-TP01-main\CBTSWE2 TP01\bin\Debug\net6.0\Microsoft.Extensions.Primitives.dll
+C:\Users\Fernando\OneDrive\Área de Trabalho\CBTSWE2-TP01-main\CBTSWE2 TP01\bin\Debug\net6.0\Microsoft.Net.Http.Headers.dll
+C:\Users\Fernando\OneDrive\Área de Trabalho\CBTSWE2-TP01-main\CBTSWE2 TP01\bin\Debug\net6.0\Newtonsoft.Json.dll
+C:\Users\Fernando\OneDrive\Área de Trabalho\CBTSWE2-TP01-main\CBTSWE2 TP01\bin\Debug\net6.0\System.IO.Pipelines.dll
+C:\Users\Fernando\OneDrive\Área de Trabalho\CBTSWE2-TP01-main\CBTSWE2 TP01\obj\Debug\net6.0\TP01.csproj.AssemblyReference.cache
+C:\Users\Fernando\OneDrive\Área de Trabalho\CBTSWE2-TP01-main\CBTSWE2 TP01\obj\Debug\net6.0\TP01.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Fernando\OneDrive\Área de Trabalho\CBTSWE2-TP01-main\CBTSWE2 TP01\obj\Debug\net6.0\TP01.AssemblyInfoInputs.cache
+C:\Users\Fernando\OneDrive\Área de Trabalho\CBTSWE2-TP01-main\CBTSWE2 TP01\obj\Debug\net6.0\TP01.AssemblyInfo.cs
+C:\Users\Fernando\OneDrive\Área de Trabalho\CBTSWE2-TP01-main\CBTSWE2 TP01\obj\Debug\net6.0\TP01.csproj.CoreCompileInputs.cache
+C:\Users\Fernando\OneDrive\Área de Trabalho\CBTSWE2-TP01-main\CBTSWE2 TP01\obj\Debug\net6.0\TP01.csproj.Up2Date
+C:\Users\Fernando\OneDrive\Área de Trabalho\CBTSWE2-TP01-main\CBTSWE2 TP01\obj\Debug\net6.0\TP01.dll
+C:\Users\Fernando\OneDrive\Área de Trabalho\CBTSWE2-TP01-main\CBTSWE2 TP01\obj\Debug\net6.0\refint\TP01.dll
+C:\Users\Fernando\OneDrive\Área de Trabalho\CBTSWE2-TP01-main\CBTSWE2 TP01\obj\Debug\net6.0\TP01.pdb
+C:\Users\Fernando\OneDrive\Área de Trabalho\CBTSWE2-TP01-main\CBTSWE2 TP01\obj\Debug\net6.0\TP01.genruntimeconfig.cache
+C:\Users\Fernando\OneDrive\Área de Trabalho\CBTSWE2-TP01-main\CBTSWE2 TP01\obj\Debug\net6.0\ref\TP01.dll
+C:\Users\Fernando\OneDrive\Área de Trabalho\CBTSWE2 TP01\CBTSWE2 TP01\bin\Debug\net6.0\TP01.exe
+C:\Users\Fernando\OneDrive\Área de Trabalho\CBTSWE2 TP01\CBTSWE2 TP01\bin\Debug\net6.0\TP01.deps.json
+C:\Users\Fernando\OneDrive\Área de Trabalho\CBTSWE2 TP01\CBTSWE2 TP01\bin\Debug\net6.0\TP01.runtimeconfig.json
+C:\Users\Fernando\OneDrive\Área de Trabalho\CBTSWE2 TP01\CBTSWE2 TP01\bin\Debug\net6.0\TP01.dll
+C:\Users\Fernando\OneDrive\Área de Trabalho\CBTSWE2 TP01\CBTSWE2 TP01\bin\Debug\net6.0\TP01.pdb
+C:\Users\Fernando\OneDrive\Área de Trabalho\CBTSWE2 TP01\CBTSWE2 TP01\bin\Debug\net6.0\Microsoft.AspNetCore.Connections.Abstractions.dll
+C:\Users\Fernando\OneDrive\Área de Trabalho\CBTSWE2 TP01\CBTSWE2 TP01\bin\Debug\net6.0\Microsoft.AspNetCore.Hosting.dll
+C:\Users\Fernando\OneDrive\Área de Trabalho\CBTSWE2 TP01\CBTSWE2 TP01\bin\Debug\net6.0\Microsoft.AspNetCore.Hosting.Abstractions.dll
+C:\Users\Fernando\OneDrive\Área de Trabalho\CBTSWE2 TP01\CBTSWE2 TP01\bin\Debug\net6.0\Microsoft.AspNetCore.Hosting.Server.Abstractions.dll
+C:\Users\Fernando\OneDrive\Área de Trabalho\CBTSWE2 TP01\CBTSWE2 TP01\bin\Debug\net6.0\Microsoft.AspNetCore.Http.dll
+C:\Users\Fernando\OneDrive\Área de Trabalho\CBTSWE2 TP01\CBTSWE2 TP01\bin\Debug\net6.0\Microsoft.AspNetCore.Http.Abstractions.dll
+C:\Users\Fernando\OneDrive\Área de Trabalho\CBTSWE2 TP01\CBTSWE2 TP01\bin\Debug\net6.0\Microsoft.AspNetCore.Http.Extensions.dll
+C:\Users\Fernando\OneDrive\Área de Trabalho\CBTSWE2 TP01\CBTSWE2 TP01\bin\Debug\net6.0\Microsoft.AspNetCore.Http.Features.dll
+C:\Users\Fernando\OneDrive\Área de Trabalho\CBTSWE2 TP01\CBTSWE2 TP01\bin\Debug\net6.0\Microsoft.AspNetCore.Routing.dll
+C:\Users\Fernando\OneDrive\Área de Trabalho\CBTSWE2 TP01\CBTSWE2 TP01\bin\Debug\net6.0\Microsoft.AspNetCore.Routing.Abstractions.dll
+C:\Users\Fernando\OneDrive\Área de Trabalho\CBTSWE2 TP01\CBTSWE2 TP01\bin\Debug\net6.0\Microsoft.AspNetCore.Server.Kestrel.dll
+C:\Users\Fernando\OneDrive\Área de Trabalho\CBTSWE2 TP01\CBTSWE2 TP01\bin\Debug\net6.0\Microsoft.AspNetCore.Server.Kestrel.Core.dll
+C:\Users\Fernando\OneDrive\Área de Trabalho\CBTSWE2 TP01\CBTSWE2 TP01\bin\Debug\net6.0\Microsoft.AspNetCore.Server.Kestrel.Https.dll
+C:\Users\Fernando\OneDrive\Área de Trabalho\CBTSWE2 TP01\CBTSWE2 TP01\bin\Debug\net6.0\Microsoft.AspNetCore.Server.Kestrel.Transport.Abstractions.dll
+C:\Users\Fernando\OneDrive\Área de Trabalho\CBTSWE2 TP01\CBTSWE2 TP01\bin\Debug\net6.0\Microsoft.AspNetCore.Server.Kestrel.Transport.Sockets.dll
+C:\Users\Fernando\OneDrive\Área de Trabalho\CBTSWE2 TP01\CBTSWE2 TP01\bin\Debug\net6.0\Microsoft.AspNetCore.WebUtilities.dll
+C:\Users\Fernando\OneDrive\Área de Trabalho\CBTSWE2 TP01\CBTSWE2 TP01\bin\Debug\net6.0\Microsoft.Extensions.Configuration.dll
+C:\Users\Fernando\OneDrive\Área de Trabalho\CBTSWE2 TP01\CBTSWE2 TP01\bin\Debug\net6.0\Microsoft.Extensions.Configuration.Abstractions.dll
+C:\Users\Fernando\OneDrive\Área de Trabalho\CBTSWE2 TP01\CBTSWE2 TP01\bin\Debug\net6.0\Microsoft.Extensions.Configuration.Binder.dll
+C:\Users\Fernando\OneDrive\Área de Trabalho\CBTSWE2 TP01\CBTSWE2 TP01\bin\Debug\net6.0\Microsoft.Extensions.Configuration.EnvironmentVariables.dll
+C:\Users\Fernando\OneDrive\Área de Trabalho\CBTSWE2 TP01\CBTSWE2 TP01\bin\Debug\net6.0\Microsoft.Extensions.Configuration.FileExtensions.dll
+C:\Users\Fernando\OneDrive\Área de Trabalho\CBTSWE2 TP01\CBTSWE2 TP01\bin\Debug\net6.0\Microsoft.Extensions.DependencyInjection.dll
+C:\Users\Fernando\OneDrive\Área de Trabalho\CBTSWE2 TP01\CBTSWE2 TP01\bin\Debug\net6.0\Microsoft.Extensions.DependencyInjection.Abstractions.dll
+C:\Users\Fernando\OneDrive\Área de Trabalho\CBTSWE2 TP01\CBTSWE2 TP01\bin\Debug\net6.0\Microsoft.Extensions.FileProviders.Abstractions.dll
+C:\Users\Fernando\OneDrive\Área de Trabalho\CBTSWE2 TP01\CBTSWE2 TP01\bin\Debug\net6.0\Microsoft.Extensions.FileProviders.Physical.dll
+C:\Users\Fernando\OneDrive\Área de Trabalho\CBTSWE2 TP01\CBTSWE2 TP01\bin\Debug\net6.0\Microsoft.Extensions.FileSystemGlobbing.dll
+C:\Users\Fernando\OneDrive\Área de Trabalho\CBTSWE2 TP01\CBTSWE2 TP01\bin\Debug\net6.0\Microsoft.Extensions.Hosting.Abstractions.dll
+C:\Users\Fernando\OneDrive\Área de Trabalho\CBTSWE2 TP01\CBTSWE2 TP01\bin\Debug\net6.0\Microsoft.Extensions.Logging.dll
+C:\Users\Fernando\OneDrive\Área de Trabalho\CBTSWE2 TP01\CBTSWE2 TP01\bin\Debug\net6.0\Microsoft.Extensions.Logging.Abstractions.dll
+C:\Users\Fernando\OneDrive\Área de Trabalho\CBTSWE2 TP01\CBTSWE2 TP01\bin\Debug\net6.0\Microsoft.Extensions.ObjectPool.dll
+C:\Users\Fernando\OneDrive\Área de Trabalho\CBTSWE2 TP01\CBTSWE2 TP01\bin\Debug\net6.0\Microsoft.Extensions.Options.dll
+C:\Users\Fernando\OneDrive\Área de Trabalho\CBTSWE2 TP01\CBTSWE2 TP01\bin\Debug\net6.0\Microsoft.Extensions.Primitives.dll
+C:\Users\Fernando\OneDrive\Área de Trabalho\CBTSWE2 TP01\CBTSWE2 TP01\bin\Debug\net6.0\Microsoft.Net.Http.Headers.dll
+C:\Users\Fernando\OneDrive\Área de Trabalho\CBTSWE2 TP01\CBTSWE2 TP01\bin\Debug\net6.0\Newtonsoft.Json.dll
+C:\Users\Fernando\OneDrive\Área de Trabalho\CBTSWE2 TP01\CBTSWE2 TP01\bin\Debug\net6.0\System.IO.Pipelines.dll
+C:\Users\Fernando\OneDrive\Área de Trabalho\CBTSWE2 TP01\CBTSWE2 TP01\obj\Debug\net6.0\TP01.csproj.AssemblyReference.cache
+C:\Users\Fernando\OneDrive\Área de Trabalho\CBTSWE2 TP01\CBTSWE2 TP01\obj\Debug\net6.0\TP01.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Fernando\OneDrive\Área de Trabalho\CBTSWE2 TP01\CBTSWE2 TP01\obj\Debug\net6.0\TP01.AssemblyInfoInputs.cache
+C:\Users\Fernando\OneDrive\Área de Trabalho\CBTSWE2 TP01\CBTSWE2 TP01\obj\Debug\net6.0\TP01.AssemblyInfo.cs
+C:\Users\Fernando\OneDrive\Área de Trabalho\CBTSWE2 TP01\CBTSWE2 TP01\obj\Debug\net6.0\TP01.csproj.CoreCompileInputs.cache
+C:\Users\Fernando\OneDrive\Área de Trabalho\CBTSWE2 TP01\CBTSWE2 TP01\obj\Debug\net6.0\TP01.csproj.Up2Date
+C:\Users\Fernando\OneDrive\Área de Trabalho\CBTSWE2 TP01\CBTSWE2 TP01\obj\Debug\net6.0\TP01.dll
+C:\Users\Fernando\OneDrive\Área de Trabalho\CBTSWE2 TP01\CBTSWE2 TP01\obj\Debug\net6.0\refint\TP01.dll
+C:\Users\Fernando\OneDrive\Área de Trabalho\CBTSWE2 TP01\CBTSWE2 TP01\obj\Debug\net6.0\TP01.pdb
+C:\Users\Fernando\OneDrive\Área de Trabalho\CBTSWE2 TP01\CBTSWE2 TP01\obj\Debug\net6.0\TP01.genruntimeconfig.cache
+C:\Users\Fernando\OneDrive\Área de Trabalho\CBTSWE2 TP01\CBTSWE2 TP01\obj\Debug\net6.0\ref\TP01.dll
